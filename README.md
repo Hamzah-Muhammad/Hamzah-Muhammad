@@ -20,7 +20,7 @@ Test results: [tokens](https://minniai.com/evidence), [FPS](https://minniai.com/
 
 - [The Edge](https://github.com/Hamzah-Muhammad/TheEdge-Overview), an AI trading floor for [Prime Investing Capital](https://primeinvestingcapital.org) with paying users. I'm its only engineer. Closed source, but I wrote up how it works.
 - [SafeDataBaseMCP](https://github.com/Hamzah-Muhammad/SafeDataBaseMCP), a database server for AI agents. Every write gets previewed before it can be committed.
-- [Ticket2PR](https://github.com/Hamzah-Muhammad/Ticket2PR), GitHub issue in, pull request out. It never merges.
+- [Ticket2PR](https://github.com/Hamzah-Muhammad/Ticket2PR), an agent that takes a GitHub issue and opens a pull request for it. It never merges.
 - [LangGraphAgentTemplate](https://github.com/Hamzah-Muhammad/LangGraphAgentTemplate), a template for building LangGraph agents.
 - [PricingWebapp](https://github.com/Hamzah-Muhammad/PricingWebapp), a stock price simulator with Black-Scholes option pricing.
 - [OpenCodingAgent](https://github.com/Hamzah-Muhammad/OpenCodingAgent) and [PCTuner](https://github.com/Hamzah-Muhammad/PCTuner-Optimization-Tool), an older coding agent and an older Windows tuner.
