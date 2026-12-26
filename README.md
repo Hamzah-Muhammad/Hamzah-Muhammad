@@ -1,4 +1,4 @@
-Hi, I'm Hamzah, co-founder and CTO of [Minni AI](https://minniai.com) in Toronto. Before this I was an SDE at Amazon. I studied electrical engineering at McMaster.
+Hi, I'm Hamzah, co-founder and CTO of [Minni AI](https://minniai.com) in Toronto. B. Eng. from McMaster University. Former Amazon SDE.
 
 ## Minni AI
 
