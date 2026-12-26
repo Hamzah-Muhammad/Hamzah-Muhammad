@@ -1,21 +1,19 @@
 # Hamzah Muhammad
 
-Founder of [Minni AI](https://minniai.com) in Toronto. Former Amazon software engineer.
+Co-founder and CTO of [Minni AI](https://minniai.com) in Toronto. Former Amazon software engineer.
 
-Minni AI makes AI agents use fewer tokens without giving worse answers. Every agent has three layers, memory, the interface around the model, and the model itself. The model is a commodity, so the saving comes from the first two.
+Minni AI makes software that cuts the token spend of AI coding agents, and an app that makes the Windows PC you already own faster.
 
 ## Minni AI
 
-Our main service is the MinniMemoryInterface, our token reduction research applied to a team's agents. These products deliver it.
-
 | Product | What it does |
 |---|---|
-| [MinniMemoryMCP](https://minniai.com/minnimemorymcp/docs) | Splits the memory files Claude Code and Codex load every turn into a small part that always loads and files that load only when a task needs them. Then it measures the saving. On [npm](https://www.npmjs.com/package/minnimemory) and as a [Claude Code plugin](https://github.com/MinniAI-com/minnimemory-plugin). |
-| MinniMemoryAgent | In development. Keeps a company's agent memory files healthy across its whole fleet and opens a pull request per repo. |
-| [MinniCode](https://minniai.com/minnicode) | A terminal coding agent in the shape of Claude Code, built for open LLMs and low token use. |
-| [MinniTuner](https://minniai.com/minnituner) | A Windows PC tuner that asks before it changes anything. |
+| [MinniCode](https://github.com/MinniAI-com/minnicode-cli) | Our open source, low-cost, open-model coding agent for the terminal, in beta. You pick the model: NVIDIA, OpenRouter or Claude on your own key, or a model on your own computer. It reads your code, makes the change, runs the tests and opens pull requests. |
+| [MinniMemoryMCP](https://minniai.com/minnimemorymcp) | Splits the memory of Claude Code and Codex into a small part that always loads and files that load only when a task needs them. It cuts Claude Code session cost by an estimated 25 to 35%, based on our testing. On [npm](https://www.npmjs.com/package/minnimemory) and as a [Claude Code plugin](https://github.com/MinniAI-com/minnimemory-plugin). |
+| [MinniMemoryAgent](https://minniai.com/minnimemoryagent) | For companies, in development. Shows what your coding agents load every turn in each repository and what it costs. Then it keeps that in order with pull requests that a person on your side merges. |
+| [Buzz](https://minniai.com/buzz) | Your PC optimization agent for Windows. It checks your PC, changes only what you approve, and shows what can be undone before you apply it. |
 
-Every claim we make is measured. A blind judge checks answer quality, and failed runs stay on the record. [See the results](https://minniai.com/evidence).
+We test our memory savings against Claude Code on its own, and a blind judge checks the answers. [See the results](https://minniai.com/evidence).
 
 Talk to us at [minniai.com](https://minniai.com).
 
