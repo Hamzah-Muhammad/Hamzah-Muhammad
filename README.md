@@ -1,43 +1,44 @@
 # Hamzah Muhammad
 
-Co-founder and CTO of [Minni AI](https://minniai.com) in Toronto. Former Amazon software engineer.
-
-Minni AI makes software that cuts the token spend of AI coding agents, and an app that makes the Windows PC you already own faster.
+Co-founder and CTO of [Minni AI](https://minniai.com) in Toronto. I studied electrical engineering at McMaster and was a software engineer at Amazon.
 
 ## Minni AI
 
-| Product | What it does |
-|---|---|
-| [MinniCode](https://github.com/MinniAI-com/minnicode-cli) | Our open source, low-cost, open-model coding agent for the terminal, in beta. You pick the model: NVIDIA, OpenRouter or Claude on your own key, or a model on your own computer. It reads your code, makes the change, runs the tests and opens pull requests. |
-| [MinniMemoryMCP](https://minniai.com/minnimemorymcp) | Splits the memory of Claude Code and Codex into a small part that always loads and files that load only when a task needs them. It cuts Claude Code session cost by an estimated 25 to 35%, based on our testing. On [npm](https://www.npmjs.com/package/minnimemory) and as a [Claude Code plugin](https://github.com/MinniAI-com/minnimemory-plugin). |
-| [MinniMemoryAgent](https://minniai.com/minnimemoryagent) | For companies, in development. Shows what your coding agents load every turn in each repository and what it costs. Then it keeps that in order with pull requests that a person on your side merges. |
-| [Buzz](https://minniai.com/buzz) | Your PC optimization agent for Windows. It checks your PC, changes only what you approve, and shows what can be undone before you apply it. |
+**Agentic Software & Hardware Optimization.** We make AI agents use fewer tokens, and we make the Windows PC you already own perform better. The idea is the same for both: get more out of what you already have.
 
-We test our memory savings against Claude Code on its own, and a blind judge checks the answers. [See the results](https://minniai.com/evidence).
+### Software: fewer tokens for AI agents
 
-Talk to us at [minniai.com](https://minniai.com).
+Tokens are what AI companies bill for. Coding agents send their memory, instructions and history to the model again on every turn, so you keep paying for text it has already read. We make that part smaller.
 
-## Also building
+- **[MinniMemoryMCP](https://minniai.com/minnimemorymcp)** cuts Claude Code session cost by an estimated 25 to 35%, based on our testing. It keeps a small core of the agent's memory loaded and opens the rest only when a task needs it. It works with Claude Code and Codex. Get it on [npm](https://www.npmjs.com/package/minnimemory) or as a [Claude Code plugin](https://github.com/MinniAI-com/minnimemory-plugin).
+- **[MinniCode](https://github.com/MinniAI-com/minnicode-cli)** is our own low-cost, open-model coding agent for the terminal, open source and in beta. The memory layer from MinniMemoryMCP is built in. You pick the model: NVIDIA, OpenRouter, Claude or one on your own computer.
+- **[MinniMemoryAgent](https://minniai.com/minnimemoryagent)** is for companies, and still in development. It shows what their coding agents load in every repository and what that costs. Then it opens pull requests that make it smaller, and the company decides what to merge.
 
-[Prime Investing Capital](https://primeinvestingcapital.org) is an AI trading floor with paying users. Prediction engines scan for stock setups, and each user gets their own AI trading persona, portfolio review and options flow.
+### Hardware: more performance from the same PC
 
-## Open source
+Background apps, power saving and default game settings can slow a Windows PC down.
 
-| Project | What it does |
-|---|---|
-| [SafeDataBaseMCP](https://github.com/Hamzah-Muhammad/SafeDataBaseMCP) | An MCP server for databases. Reads run right away. A write is previewed in a transaction that gets rolled back, and only that preview can be committed. SQLite, Postgres or AWS RDS. |
-| [OpenCodingAgent](https://github.com/Hamzah-Muhammad/OpenCodingAgent) | An open source terminal coding agent on DeepSeek V4 through NVIDIA. Edits files, runs shell and git, opens PRs. Locked to one folder and refuses to read secrets files. |
-| [Ticket2PR](https://github.com/Hamzah-Muhammad/Ticket2PR) | Give it a GitHub issue, get a pull request back. Built on the Claude Agent SDK. It never merges, and the tests make sure of that. Desktop app and CLI. |
-| [LangGraphAgentTemplate](https://github.com/Hamzah-Muhammad/LangGraphAgentTemplate) | A starting point for agents on LangChain and LangGraph 1.x. Five workflow modes, human approval, long term memory, context compaction, evals and CI come built in. You add the prompt, tools and eval cases. |
-| [PricingWebapp](https://github.com/Hamzah-Muhammad/PricingWebapp) | A stock price simulator using Geometric Brownian Motion and Black Scholes pricing, in a trading terminal style UI. Node and React. |
-| [PCTuner](https://github.com/Hamzah-Muhammad/PCTuner-Optimization-Tool) | A Windows desktop app that applies PC performance tweaks. It logs every change so it can be undone, and makes a restore point first. |
-| [The Edge overview](https://github.com/Hamzah-Muhammad/TheEdge-Overview) | How The Edge, Prime Investing Capital's trading floor, was built and how it fits together. The source is closed. |
+- **[Buzz](https://minniai.com/buzz)** is your PC optimization agent. It checks your PC and suggests changes for speed and FPS. It changes only what you approve, and shows what can be undone before you apply it. A mode for running AI models on your own PC is in development.
 
-## Stack
+### How we test
 
-| Area | Tools |
-|---|---|
-| Agents | Claude Agent SDK, OpenAI SDK, LangChain, LangGraph, MCP |
-| Backend | Python, FastAPI, Node.js, Java, PostgreSQL |
-| Frontend | TypeScript, React, Next.js |
-| Infra | AWS, Docker, Kubernetes, GitHub Actions |
+We test our token savings against Claude Code on its own, and a blind judge grades the answers. [See the token results](https://minniai.com/evidence). For Buzz, we recorded FPS before and after in two games on one PC. [See the FPS results](https://minniai.com/buzz).
+
+Talk to us at [minniai.com](https://minniai.com) or [admin@minniai.com](mailto:admin@minniai.com).
+
+## Projects outside Minni AI
+
+- **[The Edge](https://github.com/Hamzah-Muhammad/TheEdge-Overview)** is an AI trading floor with paying users. I designed and built it as the only engineer of [Prime Investing Capital](https://primeinvestingcapital.org). The code is closed, so the link goes to a write-up of how it works.
+- **[SafeDataBaseMCP](https://github.com/Hamzah-Muhammad/SafeDataBaseMCP)** lets an AI agent work on a database safely. Every write is previewed first, and only that preview can be committed. It supports SQLite, Postgres and AWS RDS.
+- **[Ticket2PR](https://github.com/Hamzah-Muhammad/Ticket2PR)** turns a GitHub issue into a tested pull request. A person always does the merge. Built on the Claude Agent SDK.
+- **[LangGraphAgentTemplate](https://github.com/Hamzah-Muhammad/LangGraphAgentTemplate)** is a starting point for agents on LangChain and LangGraph, with human approval, long-term memory, evals and CI already built.
+- **[PricingWebapp](https://github.com/Hamzah-Muhammad/PricingWebapp)** simulates stock prices with Geometric Brownian Motion and prices options with Black-Scholes.
+
+Earlier projects: [OpenCodingAgent](https://github.com/Hamzah-Muhammad/OpenCodingAgent), a terminal coding agent written without a framework, and [PCTuner](https://github.com/Hamzah-Muhammad/PCTuner-Optimization-Tool), a Windows tuning app that logs its changes so they can be undone.
+
+## What I work with
+
+- **Agents:** Claude Agent SDK, OpenAI SDK, LangChain, LangGraph, MCP
+- **Backend:** Python, FastAPI, Node.js, Java, PostgreSQL
+- **Frontend:** TypeScript, React, Next.js
+- **Infrastructure:** AWS, Docker, Kubernetes, GitHub Actions
