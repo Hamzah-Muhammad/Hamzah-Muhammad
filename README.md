@@ -14,7 +14,7 @@ Former Amazon SDE.
 
 **Hardware**
 
-- [Buzz](https://minniai.com/buzz) tunes your Windows PC for speed and FPS. You approve every change, and it tells you which ones can be undone.
+- [Buzz](https://minniai.com/buzz) optimizes your Windows PC for speed and FPS. You approve every change, and it tells you which ones can be undone.
 
 Test results: [tokens](https://minniai.com/evidence), [FPS](https://minniai.com/buzz). Questions go to admin@minniai.com.
 
